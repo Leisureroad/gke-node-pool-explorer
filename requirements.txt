@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+kubernetes
+google-cloud-container
+jinja2
